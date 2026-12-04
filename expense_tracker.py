@@ -3,7 +3,7 @@ expenses = []
 def add_expense():
     montant = float(input("Montant : "))
     expenses.append(montant)
-    print("Dépense ajoutée.")
+    print("Dépense ajoutée par Fanny !")
 
 def view_expenses():
     print(expenses)
